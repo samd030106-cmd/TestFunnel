@@ -23,10 +23,10 @@ module.exports = async (req, res) => {
 
     const r = await fetch(base + '/checkout_configurations', {
       method: 'POST',
-      headers: { Authorization: 'Bearer ' + process.env.apik_uhlEr4dd76o6M_C7122207_C_8160d1561ac0f4562c1ef6079e704f775f36eb3ca6ea204538ea2dfeb36133, 'Content-Type': 'application/json' },
+      headers: { Authorization: 'Bearer ' + process.env.WHOP_API_KEY, 'Content-Type': 'application/json' },
       body: JSON.stringify({
         plan: {
-          company_id: process.env.biz_YI7J0EwZSjUDWf,
+          company_id: process.env.WHOP_COMPANY_ID,
           currency: 'usd',
           initial_price: total,
           plan_type: 'one_time',
