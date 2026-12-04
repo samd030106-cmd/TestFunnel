@@ -33,7 +33,7 @@ module.exports = async (req, res) => {
           title: p.name + ' (' + o.size + ')'
         },
         mode: 'payment',
-        redirect_url: process.env.https://testfunnel-seven.vercel.app/,
+        redirect_url: process.env.https:SITE_URL,
         // Metadata is inherited by the payment, so you can see what to ship in Whop.
         metadata: {
           product: p.name, size: o.size, shipping_method: o.shipping,
